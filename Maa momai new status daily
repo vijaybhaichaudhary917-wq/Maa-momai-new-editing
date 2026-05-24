@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momai Maa Edits by Viju</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #ff5722;
+            color: white;
+            padding: 20px 0;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .container {
+            padding: 20px;
+        }
+        .upload-section {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background: white;
+            width: 300px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+        .card video, .card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .rating {
+            color: gold;
+            font-size: 1.5em;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .upload-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>જય મોમાઈ માં 🙏🏻</h1>
+        <p>Video Editing & Status Gallery by Viju</p>
+    </header>
+
+    <div class="container">
+        <!-- Upload Section -->
+        <div class="upload-section">
+            <h3>નવો વિડીયો કે ફોટો અપલોડ કરો</h3>
+            <input type="file" accept="video/*,image/*" id="fileInput"><br><br>
+            <button class="upload-btn">Upload (અપલોડ)</button>
+        </div>
+
+        <!-- Gallery Section -->
+        <h2>લેટેસ્ટ એડિટિંગ</h2>
+        <div class="gallery">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200?text=Momai+Maa+Photo" alt="Momai Maa">
+                <h3>મોમાઈ માં નવું સ્ટેટસ</h3>
+                <div class="rating">
+                    ☆☆☆☆☆
+                </div>
+                <p>રેટિંગ આપવા સ્ટાર પર ક્લિક કરો</p>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="card">
+                <video controls>
+                    <source src="your-video-file.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <h3>Alight Motion રીલ</h3>
+                <div class="rating">
+                    ☆☆☆☆☆
+                </div>
+                <p>રેટિંગ આપવા સ્ટાર પર ક્લિક કરો</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple Rating Script
+        const ratings = document.querySelectorAll('.rating');
+        ratings.forEach(rating => {
+            rating.addEventListener('click', function() {
+                this.innerHTML = '★★★★★'; // This is a temporary visual effect
+                alert('તમારું રેટિંગ સેવ થઈ ગયું છે! આભાર.');
+            });
+        });
+    </script>
+
+</body>
+</html>
